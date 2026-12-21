@@ -29,6 +29,6 @@
     "coverage-badges": "^1.0.7",
     "jsdom": "^31.3.0",
     "vitest": "^5.0.0",
-    "@playwright/test": "^1.66.0"
+    "@playwright/test": "^1.66.1"
   }
 }
